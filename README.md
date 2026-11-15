@@ -53,7 +53,7 @@ node manager/tools/make_pdf.js treatise.html treatise.pdf   # refresh the treati
 
 ## The Beyond Bot app
 
-`app/` is **Beyond Bot**, an installable web app (PWA) for the trading bot of `techbot.html`: <https://beyond-oraganization.github.io/Beyond-Website/app/>. It speaks only the bot's HTTPS command API (`beyondbot serve`) and covers every command and every view of the bot's terminal UI: session, trading, markets with charts, backtests, orders, strategies, a console, system health and the bot's account. It uses this site's colours, fonts and both themes, and shares the theme choice with it.
+The app for the trading bot of `techbot.html` now lives in its own repository, [Beyond-Hedge-Fund](https://github.com/Beyond-Oraganization/Beyond-Hedge-Fund), at <https://beyond-oraganization.github.io/Beyond-Hedge-Fund/app/>, and `techbot.html` links there. The older copy below stays published at <https://beyond-oraganization.github.io/Beyond-Website/app/> but is no longer updated. `app/` is that older **Beyond Bot**, an installable web app (PWA). It speaks only the bot's HTTPS command API (`beyondbot serve`) and covers every command and every view of the bot's terminal UI: session, trading, markets with charts, backtests, orders, strategies, a console, system health and the bot's account. It uses this site's colours, fonts and both themes, and shares the theme choice with it.
 
 Its source is `pwa/` (React, TypeScript, Vite). `app/` is the build, committed like the site's other generated files; CI rebuilds it and fails if it differs, so **after editing `pwa/`, rebuild and commit `app/`**:
 
