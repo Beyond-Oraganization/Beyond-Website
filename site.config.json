@@ -82,8 +82,8 @@
           "id": "technologies",
           "label": "Technologies",
           "title": "Tools Beyondia already has",
-          "text": "Beyond Sales and Beyond Bot, with their code on GitHub.",
-          "kids": "Rooms: Beyond Sales · Beyond Bot",
+          "text": "Beyond Sales, Beyond Bot and Beyond Software, with their code on GitHub.",
+          "kids": "Rooms: Beyond Sales · Beyond Bot · Beyond Software",
           "href": "technologies.html",
           "visible": true
         },
@@ -146,6 +146,19 @@
         ],
         "page": "techbot.html",
         "visible": true
+      },
+      {
+        "id": "beyond-software",
+        "name": "Beyond-Software",
+        "url": "https://github.com/Beyond-Oraganization/Beyond-Software",
+        "description": "The one program people install to get Beyond products, starting with Beyond Sales: it downloads each product, checks that it is genuine, sets it up, keeps it updated and removes it on request.",
+        "stack": [
+          "Python",
+          "macOS",
+          "Windows"
+        ],
+        "visible": true,
+        "page": "techsoftware.html"
       },
       {
         "id": "beyond-website",

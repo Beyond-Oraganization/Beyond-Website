@@ -12,7 +12,7 @@ Plain static HTML, CSS, one small script and a few images: no framework and noth
 - `conclusions.html` — conclusions of the treatise
 - `ideology.html`, `principles.html`, `treatise.html`, `rules.html` — ideology (the treatise also comes as `treatise.pdf`)
 - `plans.html` — plans
-- `technologies.html`, `techsales.html`, `techbot.html` — technologies
+- `technologies.html`, `techsales.html`, `techbot.html`, `techsoftware.html` — technologies
 - `community.html` — community, with the application form (see below)
 - `creator.html` — the creator
 - `search.html` — search over every page; `404.html` — the page for a wrong address
